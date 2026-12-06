@@ -29,7 +29,8 @@ them are already here, with the parameters a running service uses.
 | [site](https://github.com/dualityvpn/site) | The website: public pages, account area, checkout, Telegram Mini App |
 | [config](https://github.com/dualityvpn/config) | Products, prices, plans and interface strings for every client |
 
-Everything is under GPL-3.0. The Duality VPN name, logo and artwork are not.
+The backend is under AGPL-3.0, with a commercial licence on request; everything else is under
+GPL-3.0. The Duality VPN name, logo and artwork are not licensed under either.
 
 ---
 [Get Duality VPN](https://dualityvpn.io) • [App Store](https://apps.apple.com/app/id6752567973) • [Google Play](https://play.google.com/store/apps/details?id=com.fprojects.duality)
