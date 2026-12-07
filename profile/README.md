@@ -2,21 +2,17 @@
 
 <img src="https://dualityvpn.io/icon-192.png" width="96" height="96" alt="Duality VPN">
 
-### A whole VPN service, in the open
+### Duality VPN source code
 
 </div>
 
-Duality VPN is a working VPN service: apps in the App Store and on Google Play, a site, a backend
-and the servers behind them, all built from the six repositories here.
+Source code of the Duality VPN service: the apps for iOS, macOS and Android, the website, the
+backend API and the VPN node, plus the configuration they share.
 
-The code is published so that you can check what the apps and the servers do with your data, and
-so that nobody starting a VPN service has to write these parts again: accounts and payments,
-traffic limits, regions with connections spread over their servers, two-hop routes, clients for
-iOS, macOS and Android, a site with checkout and one shared configuration, with the parameters of
-the running service. Every README lists what is stored, what is logged and what is sent to other
-services, with the file behind each statement.
-[See what a server keeps](https://github.com/dualityvpn/node#privacy-and-security-facts) ·
-[Run your own](https://github.com/dualityvpn/backend/blob/HEAD/docs/SELF_HOSTING.md)
+Each README lists what the component stores, what it logs and what it sends to other services,
+with the file behind each statement. The backend has a guide for running the whole set yourself.
+[What a VPN node keeps](https://github.com/dualityvpn/node#privacy-and-security-facts) ·
+[Self-hosting](https://github.com/dualityvpn/backend/blob/HEAD/docs/SELF_HOSTING.md)
 
 | Repository | What it is | Licence |
 |---|---|---|
