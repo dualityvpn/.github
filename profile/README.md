@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://dualityvpn.io/icon-192.png" width="96" height="96" alt="Duality VPN">
+<img src="https://dualityvpn.io/assets/images/blog/5-important-cases-why-you-need-vpn/hero.jpg" width="100%" alt="Duality VPN">
 
 ### Duality VPN source code
 
