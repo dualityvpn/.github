@@ -24,6 +24,6 @@ with the file behind each statement. The backend has a guide for running the who
 | [config](https://github.com/dualityvpn/config) | Products, prices, plans and interface strings for every client | GPL-3.0 |
 
 ---
-[Get Duality VPN](https://dualityvpn.io) • [App Store](https://apps.apple.com/app/id6752567973) • [Google Play](https://play.google.com/store/apps/details?id=com.fprojects.duality)
+[Get Duality VPN](https://dualityvpn.io/?utm_source=github&utm_medium=readme&utm_campaign=open-source&utm_content=profile) • [App Store](https://apps.apple.com/app/apple-store/id6752567973?pt=128119500&ct=github-profile&mt=8) • [Google Play](https://play.google.com/store/apps/details?id=com.fprojects.duality&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme%26utm_campaign%3Dopen-source%26utm_content%3Dprofile)
 
 <sub>The Duality VPN name, logo and artwork are not licensed under the licences above.</sub>
