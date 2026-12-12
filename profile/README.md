@@ -19,7 +19,7 @@ with the file behind each statement. The backend has a guide for running the who
 | [backend](https://github.com/dualityvpn/backend) | The API: accounts, plans, payments, traffic limits, regions and servers, client configuration | AGPL-3.0; commercial licence on request |
 | [node](https://github.com/dualityvpn/node) | A VPN server: a Go gateway in front of Xray | GPL-3.0 |
 | [ios](https://github.com/dualityvpn/ios) | The iPhone, iPad and Mac app | GPL-3.0 |
-| [android](https://github.com/dualityvpn/android) | The Android app | GPL-3.0 |
+| [flutter](https://github.com/dualityvpn/flutter) | The Android, Android TV and Windows app | GPL-3.0 |
 | [site](https://github.com/dualityvpn/site) | The website: public pages, account area, checkout, Telegram Mini App | GPL-3.0 |
 | [config](https://github.com/dualityvpn/config) | Products, prices, plans and interface strings for every client | GPL-3.0 |
 
